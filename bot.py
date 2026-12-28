@@ -5,7 +5,7 @@ import aiohttp
 from bs4 import BeautifulSoup
 from discord.ext import commands
 
-TOKEN = os.getenv("MTU4Njk0MjY4OTI1NTg4NzAzMA.Ggtlgi.FNcxiy-gajDSMNI8P-m6aLulHeMXLsDVVqaIy4")  # Set this on your cloud host, don't paste it here
+TOKEN = os.getenv("DISCORD_TOKEN")  # Set this on your cloud host, don't paste it here
 
 intents = discord.Intents.default()
 intents.message_content = True
